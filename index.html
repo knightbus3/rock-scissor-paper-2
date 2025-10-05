@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>じゃんけん</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <kv class="title">
+        <h1>じゃんけんポン！</h1>
+        <div>
+            <p>コンピュータの手</p>
+            <p class="com" id="com_hand">グー</p>
+        </div>
+        <div">
+            <p>あなたの手</p>
+            <p class="me" id="my_hand">グー</p>
+        </div>
+    </kv>
+    <div>
+        <button id="rock" onclick="rock_hand();com_hand();judge(my,com);">グー</button>
+        <button id="scissor" onclick="scissor_hand();com_hand();judge(my,com);">チョキ</button>
+        <button id="paper" onclick="paper_hand();com_hand();judge(my,com);">パー</button>
+    </div>
+    <div>
+        <h2 class="h2" id="result">勝敗</h2>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
